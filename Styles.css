@@ -1,0 +1,544 @@
+:root {
+  --primary-color: #9c6644;
+  --secondary-color: #ffc300;
+  --background-color: #f7f7e9;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-color);
+  font-family: "Vendana", sans-serif;
+  color: black;
+}
+
+/* Navbar start */
+.Navbar-Section {
+  display: flex;
+  padding: 15px 5%;
+  background-color: white;
+  border: 1px solid black;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Logo {
+  font-weight: 700;
+  font-size: 1.5em;
+  color: black;
+}
+
+.Logo span {
+  color: var(--primary-color);
+}
+
+.Navbar-Section ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.Navbar-Section ul li a {
+  margin-left: 15px;
+  padding: 10px 10px;
+  text-decoration: none;
+  font-size: 1em;
+  color: black;
+  transition: color 0.5s;
+}
+
+.Navbar-Section ul li a:hover {
+  color: var(--primary-color);
+}
+
+/* List Biograf start */
+.List-Biografi {
+  display: inline-block;
+  position: relative;
+}
+
+.List-Biografi-Btn {
+  padding: 8px 10px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.List-Biografi-Content {
+  display: none;
+  position: absolute;
+  z-index: 1001;
+  min-width: 180px;
+  top: 100%;
+  right: 0;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  box-shadow: 0px 8px 15px 0px rgba(0, 0, 0, 0.2);
+}
+
+.List-Biografi:hover .List-Biografi-Content {
+  display: block;
+}
+
+.List-Biografi-Content a {
+  margin-left: 0;
+  display: block;
+  padding: 12.5px 12.5px;
+  text-decoration: none;
+  color: black;
+  text-align: left;
+}
+
+.List-Biografi-Content a:hover {
+  background-color: #f1f1f1;
+  color: black;
+}
+/* List Biograf end */
+/* Navbar end */
+
+/* Hero Section start */
+.Hero-Section {
+  display: flex;
+  padding: 75px 5%;
+  justify-content: center;
+}
+
+.Hero-Content {
+  padding: 50px;
+  width: 100%;
+  max-width: 1000px;
+  background-color: var(--primary-color);
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.Hero-Content h1 {
+  margin-bottom: 10px;
+  font-family: "Playfair Display", serif;
+  font-size: 3.5em;
+  color: white;
+}
+
+.Hero-Content p {
+  margin-bottom: 30px;
+  font-size: 1.3em;
+}
+
+.Btn-Biografi {
+  display: inline-block;
+  padding: 15px 25px;
+  background-color: var(--secondary-color);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  color: black;
+  transition: background-color 1s;
+}
+
+.Btn-Biografi:hover {
+  background-color: white;
+}
+/* Hero Section end */
+
+/* Rangkuman start*/
+.Rangkuman-Section {
+  display: flex;
+  padding: 75px 5%;
+  justify-content: center;
+}
+
+.Rangkuman-Content {
+  padding: 50px;
+  width: 100%;
+  max-width: 1000px;
+  background-color: var(--primary-color);
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.Rangkuman-Content h1 {
+  margin-bottom: 10px;
+  font-family: "Playfair Display", serif;
+  font-size: 3.5em;
+  color: white;
+}
+
+.Rangkuman-Content p {
+  margin-bottom: 30px;
+  font-size: 1em;
+}
+/* Rangkuman end */
+
+/* Delegasi Section start */
+.Delegasi-Section h2 {
+  margin: 75px;
+  padding: 15px;
+}
+.Delegasi-Section h2 {
+  margin-bottom: 40px;
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-size: 2em;
+  color: black;
+}
+
+.Delegasi-List {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.Delegasi-List a {
+  text-decoration: none;
+}
+
+.Tokoh-Card {
+  padding: 10px;
+  width: 200px;
+  height: 225px;
+  background-color: white;
+  border-radius: 7.5px;
+  border: 1px solid black;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 1s;
+}
+
+.Tokoh-Card:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.Tokoh-Card img {
+  margin: 15px;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid black;
+}
+
+.Tokoh-Card h3 {
+  margin-top: 0;
+  font-size: 1.5em;
+  color: black;
+}
+/* Delegasi Section end */
+
+/* Footer Start */
+footer {
+  margin-top: 100px;
+  padding: 15px 0;
+  background-color: #333;
+  text-align: center;
+  color: white;
+} /* Footer end */
+
+/* Halaman Biografi start */
+/* Navbar start */
+.Navbar-Biografi {
+  display: flex;
+  padding: 15px 5%;
+  background-color: white;
+  border: 1px solid black;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Logo-Biografi {
+  font-weight: 700;
+  font-size: 1.5em;
+  color: black;
+}
+
+.Logo-Biografi span {
+  color: var(--primary-color);
+}
+
+.Navbar-Biografi ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.Navbar-Biografi ul li a {
+  margin-left: 10px;
+  padding: 7.5px 7.5px;
+  text-decoration: none;
+  font-size: 0.7em;
+  color: black;
+  transition: color 0.5s;
+}
+
+.Navbar-Biografi ul li a:hover {
+  color: var(--primary-color);
+}
+/* Navbar end */
+
+.Biography-Container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 20px auto;
+  padding: 30px;
+  max-width: 900px;
+  border-radius: 7.5px;
+  border: 1px solid black;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.Profile-Header {
+  padding-bottom: 20px;
+  text-align: center;
+}
+
+.Profile-Header img {
+  margin-bottom: 15px;
+  height: 180px;
+  width: 180px;
+  border-radius: 50%;
+  border: 1px solid black;
+  object-fit: cover;
+}
+
+.Profile-Header h1 {
+  margin: 5px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 2.5em;
+  color: var(--primary-color); /* Cokelat */
+}
+
+.Section-Bio h3 {
+  margin-top: 35px;
+  padding-left: 10px;
+  border-left: 5px solid var(--primary-color);
+  color: black;
+}
+
+.Detail-List {
+  padding: 0;
+  list-style-type: none;
+}
+
+.Detail-List li {
+  margin-bottom: 8px;
+  padding: 12px;
+  background: var(--primary-color);
+  border-radius: 4px;
+  border: 1px solid black;
+  color: white;
+}
+
+.Kutipan {
+  margin: 25px 0;
+  padding: 15px;
+  padding-left: 15px;
+  font-style: italic;
+  background-color: #e0f2f1;
+  border-radius: 4px;
+  border-left: 5px solid #004d40;
+  color: black;
+}
+/* Halaman Biografi end */
+
+/* Responsif start */
+/* Responsif Index start */
+@media (max-width: 768px) {
+  .Navbar-Section {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+  }
+
+  .Logo {
+    margin-bottom: 10px;
+  }
+
+  .Navbar-Section nav {
+    width: 100%;
+  }
+
+  .Navbar-Section nav ul {
+    flex-direction: column;
+    width: 100%;
+    text-align: left;
+  }
+
+  .Navbar-Section nav ul li {
+    margin: 5px 0;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .Navbar-Section nav ul li a {
+    padding: 10px 15px;
+    border-bottom: 1px solid #555;
+  }
+
+  .List-Biografi-Content {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+  }
+
+  .List-Biografi-Content a {
+    padding-left: 30px;
+  }
+
+  .Hero-Section {
+    padding-top: 200px;
+  }
+
+  .Hero-Content h1 {
+    font-size: 1.8em;
+  }
+
+  .Hero-Content p {
+    font-size: 1em;
+  }
+
+  .Rangkuman-Section,
+  .Delegasi-Section {
+    padding: 30px 4%;
+  }
+
+  .Delegasi-List {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Tokoh-Card {
+    width: 80%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Hero-Content h1 {
+    font-size: 1.5em;
+  }
+
+  .Hero-Content p {
+    font-size: 0.9em;
+  }
+
+  .Tokoh-Card {
+    width: 90%;
+  }
+
+  footer p {
+    font-size: 0.8em;
+  }
+}
+/* Responsif Index end */
+
+/* Responsif Halaman Biografi start */
+@media (max-width: 768px) {
+  .Navbar-Biografi {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+  }
+
+  .Logo-Biografi {
+    margin-bottom: 10px;
+  }
+
+  .Navbar-Biografi nav {
+    width: 100%;
+  }
+
+  .Navbar-Biografi nav ul {
+    flex-direction: column;
+    width: 100%;
+    text-align: left;
+  }
+
+  .Navbar-Biografi nav ul li {
+    margin: 5px 0;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .Navbar-Biografi nav ul li a {
+    padding: 10px 15px;
+    border-bottom: 1px solid #555;
+  }
+
+  .Navbar-Biografi nav ul li:last-child a {
+    border-bottom: none;
+  }
+
+  .List-Biografi-Content {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+  }
+
+  .List-Biografi-Content a {
+    padding-left: 30px;
+  }
+
+  .Biography-Container {
+    padding-top: 250px;
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .Profile-Header {
+    padding: 20px 10px;
+  }
+
+  .Profile-Header h1 {
+    font-size: 1.5em;
+  }
+
+  .Section-Bio {
+    padding: 20px;
+  }
+
+  .Kutipan {
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 480px) {
+  .Biography-Container {
+    padding-top: 270px;
+  }
+
+  .Profile-Header img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .Profile-Header h1 {
+    font-size: 1.3em;
+  }
+
+  .Profile-Header p {
+    font-size: 0.9em;
+  }
+
+  .Detail-List li,
+  .Section-Bio p {
+    font-size: 0.9em;
+  }
+
+  footer {
+    font-size: 0.8em;
+  }
+}
+/* Responsif Halaman Biografi end */
+/* Responsif end */
